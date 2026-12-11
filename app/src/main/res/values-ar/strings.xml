@@ -16,4 +16,37 @@
     <string name="after">بعد</string>
     <string name="adhan_sound">صوت الأذان</string>
     <string name="timings_today">مواقيت اليوم</string>
+    <string name="notification_channel_name">العد التنازلي للصلاة</string>
+    <string name="waiting_for_data">في انتظار مواقيت الصلاة…</string>
+    <string name="error_no_internet">لا يوجد اتصال بالإنترنت</string>
+    <string name="error_server">تعذّر جلب مواقيت الصلاة</string>
+    <string name="error_parse">خطأ في قراءة البيانات</string>
+
+    <string name="channel_alert_sound">تنبيه وقت الصلاة</string>
+    <string name="channel_alert_adhan">تنبيه وقت الصلاة (مع الأذان)</string>
+    <string name="prayer_time_title">حان وقت %1$s</string>
+    <string name="stop_adhan">إيقاف الأذان</string>
+
+    <string name="adhan_downloading">جارٍ تنزيل الأذان…</string>
+    <string name="adhan_ready">تم تنزيل الأذان</string>
+    <string name="adhan_download_failed">تعذّر تنزيل الأذان. تحقق من الاتصال وحاول مرة أخرى.</string>
+
+    <string name="location_title">الموقع</string>
+    <string name="location_by_city">الدولة والمدينة</string>
+    <string name="location_by_coords">خط العرض وخط الطول</string>
+    <string name="location_coordinates">الإحداثيات</string>
+    <string name="hint_country">الدولة (مثال: مصر)</string>
+    <string name="hint_city">المدينة (مثال: القاهرة)</string>
+    <string name="hint_latitude">خط العرض (‎-90 إلى 90)</string>
+    <string name="hint_longitude">خط الطول (‎-180 إلى 180)</string>
+    <string name="error_required">مطلوب</string>
+    <string name="error_latitude">أدخل رقمًا بين -90 و 90</string>
+    <string name="error_longitude">أدخل رقمًا بين -180 و 180</string>
+
+    <string name="location_not_selected">اختر موقعك للحصول على مواقيت الصلاة الصحيحة.</string>
+    <string name="select_location">تحديد الموقع</string>
+    <string name="prayer_times_title">مواقيت الصلاة</string>
+
+    <string name="next_prayer_in">الصلاة القادمة بعد</string>
+
 </resources>

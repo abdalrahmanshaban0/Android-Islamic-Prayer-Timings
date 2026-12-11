@@ -43,6 +43,7 @@ dependencies {
     implementation(libs.material)
     implementation(libs.okhttp)
     implementation(libs.androidx.swiperefreshlayout)
+    implementation(libs.material.vversion)
 
 
     testImplementation(libs.junit)

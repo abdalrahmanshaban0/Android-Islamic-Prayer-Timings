@@ -1,10 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand -->
+    <color name="brand_primary">#176B52</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#D6EEE4</color>
+    <color name="brand_on_primary_container">#123F31</color>
+
+    <!-- Secondary -->
+    <color name="brand_secondary">#587568</color>
+    <color name="brand_on_secondary">#FFFFFF</color>
+
+    <!-- Background and surfaces -->
+    <color name="screen_background">#F4F7F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#183D30</color>
+    <color name="surface_variant">#E5ECE8</color>
+    <color name="on_surface_variant">#52675D</color>
+
+    <!-- Other -->
+    <color name="outline">#9AAEA3</color>
+    <color name="divider">#EDF1EE</color>
+    <color name="header_background">#155B46</color>
+    <color name="error">#BA1A1A</color>
+
 </resources>
